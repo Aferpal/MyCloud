@@ -63,4 +63,4 @@ app.post('/dfile', (req, res)=>{
 })
 
 
-app.listen(3000, () => console.log('server on port 3030'));
+app.listen(3000, () => console.log('  > server on port 3000\n  > Ctrl + Click http://localhost:3000\n'));

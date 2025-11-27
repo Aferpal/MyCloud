@@ -25,5 +25,5 @@ document.getElementById('up').addEventListener('click', function(){
 
 
 document.getElementById('down').addEventListener('click', function(){
-    window.open('download');
+    window.location.replace('/download');
 })
